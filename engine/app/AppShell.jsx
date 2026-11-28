@@ -75,6 +75,9 @@ export default function AppShell() {
               across {META?.fields?.length} {str("group", META?.fields?.length ?? 2)}{" "}
               · {cfg.name}
             </span>
+            {cfg.footerNote && (
+              <div className="site-footer-note">{cfg.footerNote}</div>
+            )}
           </footer>
         </main>
       </div>

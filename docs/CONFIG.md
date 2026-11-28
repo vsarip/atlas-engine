@@ -41,6 +41,7 @@ export default {
   sections: [S.Intuition, ..., LocalSection],  // ordered detail-page renderers
   widgets: { ...genericWidgets, "my-widget": MyWidget },
   features: { randomButton?: boolean },
+  footerNote?: string | JSX,                   // "about" line under the footer count (v0.1.2)
 };
 ```
 

@@ -1147,6 +1147,11 @@ h4 {
   font-size: 13px;
   text-align: center;
 }
+.site-footer-note {
+  max-width: 640px;
+  margin: 8px auto 0;
+  line-height: 1.5;
+}
 .scrim {
   display: none;
 }

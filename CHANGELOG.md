@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.2 — 2026-11-28
+
+- Optional `footerNote` in `atlas.config.jsx` (string or JSX): an "about"
+  line rendered under the footer count on every page. For how the content was
+  made, attributions and disclaimers. Absent = footer unchanged.
+
 ## v0.1.1 — 2026-11-28
 
 Template and packaging fixes found while standing up country-atlas; no
