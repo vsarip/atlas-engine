@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.1.1 — 2026-11-28
+
+Template and packaging fixes found while standing up country-atlas; no
+engine code change.
+- `--init` scaffold ships `app/public/_headers` + `health`.
+- Shell scripts marked executable in git (templates, engine, fixtures).
+- Template `main.jsx` imports the engine before the atlas config so atlas
+  CSS wins equal-specificity ties.
+
 ## v0.1.0 — 2026-07-30
 
 Initial extraction from finance-atlas (the ahead twin: escape-aware `\$`
