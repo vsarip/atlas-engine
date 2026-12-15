@@ -1,5 +1,20 @@
 # CLAUDE.md
 
+## Resume here (updated 2026-12-14)
+
+Read this first when the owner says "resume". **Stable library, nothing in progress.** Latest
+release is `v0.1.2` (2026-11-28, optional `footerNote`); see `CHANGELOG.md`. No engine change
+is pending or planned in the docs.
+
+- Nothing is owed here. Ask the owner what he wants next.
+- If an engine change is asked for: build both fixtures, tag `vX.Y.Z`, then re-sync each
+  consuming atlas (see "Rules" below) and redeploy the agent-gateway atlas bundle if any
+  atlas page changes: `agent-gateway/tools/deploy.sh thc-da05`.
+
+Good to know: branch `main`, clean, no unmerged branches, no open PRs. Consumers on
+`v0.1.2`: math, body, astronomy, nesummits. `country_concepts` is still on `v0.1.0`;
+science and finance are the pre-engine twins and do not vendor it.
+
 ## What this is
 
 **atlas-engine** — the shared engine behind the Atlas family of fully-static
