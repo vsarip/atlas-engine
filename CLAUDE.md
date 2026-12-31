@@ -1,12 +1,12 @@
 # CLAUDE.md
 
-## Resume here (updated 2026-12-14)
+## Resume here (updated 2026-12-31)
 
 Read this first when the owner says "resume". **Stable library, nothing in progress.** Latest
 release is `v0.1.2` (2026-11-28, optional `footerNote`); see `CHANGELOG.md`. No engine change
-is pending or planned in the docs.
+is in progress; three requirements are recorded for the framework work (next section).
 
-- Nothing is owed here. Ask the owner what he wants next.
+- Ask the owner what he wants next, and raise the three requirements when the framework is designed.
 - If an engine change is asked for: build both fixtures, tag `vX.Y.Z`, then re-sync each
   consuming atlas (see "Rules" below) and redeploy the agent-gateway atlas bundle if any
   atlas page changes: `agent-gateway/tools/deploy.sh thc-da05`.
@@ -14,6 +14,26 @@ is pending or planned in the docs.
 Good to know: branch `main`, clean, no unmerged branches, no open PRs. Consumers on
 `v0.1.2`: math, body, astronomy, nesummits. `country_concepts` is still on `v0.1.0`;
 science and finance are the pre-engine twins and do not vendor it.
+
+## Requirements from the portal (recorded 2026-12-31, not designed or built)
+
+The owner plans one public portal for all the atlases, with Google ads, at `afewthingsabout.com`
+(`../atlas-portal/CLAUDE.md`). It starts only after the engine framework and Cuisine Atlas are done and
+every atlas, Science and Finance included, is merged into the framework. On 2026-12-31 he asked for these
+three requirements to be noted here:
+
+1. **A real page for every entry**: its own address (no `#`), its own title and description, and its full
+   text in the HTML itself, with the animation loading on top. Today every entry sits behind `#/c/<id>`,
+   so a search engine sees a whole atlas as one page.
+2. **A sitemap** listing every entry page, made by the build.
+3. **An on/off switch for ad places**, so that the private staging copy (ads off, behind Authentik) and the
+   public site are the same build. Ad places are never over or inside an animation.
+
+To settle in the framework's design, because they touch the rules below:
+- The engine builds a single file that must also work from `file://`, with frozen `#/` routes. Real pages
+  need either a second build output next to it or a change to those rules.
+- Old `#/c/<id>` links must still reach the right entry. A server never sees the part after the `#`, so
+  the page itself has to forward them.
 
 ## What this is
 
